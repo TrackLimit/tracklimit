@@ -2,9 +2,10 @@
 
 ## Stack
 
-- **Languages** — Go, Python
-- **Infra** — Kubernetes (CKA), Docker, Terraform, ArgoCD, AWS
-- **Backend** — FastAPI, MySQL
+- **Languages** — Python, Go
+- **Infra** — Kubernetes, Docker, Terraform, ArgoCD, AWS
+- **Framework** — FastAPI
+- **Database** — MySQL
 - **Observability** — Prometheus, Grafana
 - **CI/CD** — GitHub Actions
 
